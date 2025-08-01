@@ -1,0 +1,8 @@
+<button type="button" class="image {{if this.isLarge "large"}}" {{on "click" this.toggleSize}}>
+  <img ...attributes>
+  {{#if this.isLarge}}
+  <large>View Smaller</large>
+{{else}}
+    <small>View Larger</small>
+{{/if}}
+</button>
