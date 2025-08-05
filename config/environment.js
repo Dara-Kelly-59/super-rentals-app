@@ -43,6 +43,7 @@ module.exports = function (environment) {
   if (environment === 'production') {
     // here you can enable a production-specific feature
   }
-    ENV.MAPBOX_ACCESS_TOKEN = 'pk.eyJ1Ijoic25hY2tib3gwNSIsImEiOiJjbWRyNW02NWQwZG5lMm1zYWZrZnA2bW5jIn0.xOuiKFjSo0k0mBnzVmepnw'
+  ENV.MAPBOX_ACCESS_TOKEN =
+    'pk.eyJ1Ijoic25hY2tib3gwNSIsImEiOiJjbWRyNW02NWQwZG5lMm1zYWZrZnA2bW5jIn0.xOuiKFjSo0k0mBnzVmepnw';
   return ENV;
 };

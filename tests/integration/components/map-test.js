@@ -57,7 +57,7 @@ module('Integration | Component | map', function (hooks) {
     assert.dom('.map img').hasAttribute('alt', 'A map of San Francisco');
   });
 
-   test('it updates the `src` attribute when the arguments change', async function (assert) {
+  test('it updates the `src` attribute when the arguments change', async function (assert) {
     this.setProperties({
       lat: 37.7749,
       lng: -122.4194,
@@ -133,7 +133,7 @@ module('Integration | Component | map', function (hooks) {
     let img = find('.map img');
     assert.ok(
       img.src.startsWith('https://api.mapbox.com/'),
-      'the src starts with "https://api.mapbox.com/"'
+      'the src starts with "https://api.mapbox.com/"',
     );
     assert.strictEqual(img.width, 150, 'the width is 150');
     assert.strictEqual(img.height, 120, 'the height is 120');
